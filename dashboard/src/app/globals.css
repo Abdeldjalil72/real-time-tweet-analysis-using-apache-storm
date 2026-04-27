@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) rgba(255, 255, 255, 0.04);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(
+      1200px circle at 20% 10%,
+      rgba(99, 102, 241, 0.18),
+      transparent 55%
+    ),
+    radial-gradient(
+      900px circle at 80% 30%,
+      rgba(34, 211, 238, 0.14),
+      transparent 55%
+    ),
+    radial-gradient(
+      1000px circle at 50% 90%,
+      rgba(16, 185, 129, 0.12),
+      transparent 55%
+    ),
+    #070a12;
+  color: #fafafa;
+}
